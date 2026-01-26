@@ -1,4 +1,4 @@
-package com.github.vikthorvergara.langchain4j.rag;
+package com.github.vikthorvergara.langchain4j.common;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -44,5 +44,13 @@ public final class Config {
             System.exit(1);
         }
         return key;
+    }
+
+    public static String get(String key) {
+        return properties.getProperty(key);
+    }
+
+    public static String get(String key, String defaultValue) {
+        return properties.getProperty(key, defaultValue);
     }
 }

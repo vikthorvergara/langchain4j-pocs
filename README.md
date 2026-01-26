@@ -18,14 +18,14 @@ Java 25 POCs using LangChain4j v1.10.0
 ## Build All
 
 ```bash
-mvn compile
+mvn clean install
 ```
 
 ## Run a POC
 
 ```bash
-cd rag
-cp src/main/resources/config.properties.template config.properties
-# add your Gemini API key to config.properties
+cp common/src/main/resources/config.properties.template common/src/main/resources/config.properties
+# add your Gemini API key to common/src/main/resources/config.properties
+cd rag # or other POC
 mvn exec:java
 ```

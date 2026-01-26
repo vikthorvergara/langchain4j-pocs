@@ -1,5 +1,6 @@
 package com.github.vikthorvergara.langchain4j.rag;
 
+import com.github.vikthorvergara.langchain4j.common.Config;
 import dev.langchain4j.data.segment.TextSegment;
 
 import java.io.IOException;

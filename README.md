@@ -13,6 +13,7 @@ Java 25 POCs using LangChain4j v1.10.0
 | Module | Description |
 |---|---|
 | [rag](rag/) | Question answering on provided PDF documents using RAG |
+| [tool-calling](tool-calling/) | AI agent that uses external tools |
 
 ## Build All
 

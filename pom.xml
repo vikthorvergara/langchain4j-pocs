@@ -12,6 +12,7 @@
     <modules>
         <module>common</module>
         <module>rag</module>
+        <module>tool-calling</module>
     </modules>
 
     <properties>

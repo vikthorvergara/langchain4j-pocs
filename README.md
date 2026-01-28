@@ -14,6 +14,7 @@ Java 25 POCs using LangChain4j v1.10.0
 |---|---|
 | [rag](rag/) | Question answering on provided PDF documents using RAG |
 | [tool-calling](tool-calling/) | AI agent that uses external tools |
+| [structured-extraction](structured-extraction/) | Extract structured data from unstructured text |
 
 ## Build All
 

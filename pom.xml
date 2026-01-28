@@ -13,6 +13,7 @@
         <module>common</module>
         <module>rag</module>
         <module>tool-calling</module>
+        <module>structured-extraction</module>
     </modules>
 
     <properties>

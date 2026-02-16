@@ -2,7 +2,7 @@ package com.github.vikthorvergara.langchain4j.chat;
 
 import dev.langchain4j.memory.ChatMemory;
 import dev.langchain4j.model.chat.ChatModel;
-import dev.langchain4j.model.googleai.GoogleAiGeminiChatModel;
+import dev.langchain4j.model.openai.OpenAiChatModel;
 import dev.langchain4j.service.AiServices;
 import dev.langchain4j.service.SystemMessage;
 
@@ -19,9 +19,9 @@ public class ChatService {
     public ChatService(String apiKey, MessageRepository repository, int maxMessages) {
         this.repository = repository;
         this.maxMessages = maxMessages;
-        this.model = GoogleAiGeminiChatModel.builder()
+        this.model = OpenAiChatModel.builder()
             .apiKey(apiKey)
-            .modelName("gemini-3-flash-preview")
+            .modelName("gpt-4o-mini")
             .build();
     }
 

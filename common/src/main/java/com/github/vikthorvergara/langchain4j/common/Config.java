@@ -36,10 +36,10 @@ public final class Config {
         }
     }
 
-    public static String getGeminiApiKey() {
-        String key = properties.getProperty("gemini.api.key");
+    public static String getOpenAiApiKey() {
+        String key = properties.getProperty("openai.api.key");
         if (key == null || key.isBlank() || key.equals("your-key-here")) {
-            System.err.println("gemini.api.key not configured in config.properties");
+            System.err.println("openai.api.key not configured in config.properties");
             System.err.println("Copy config.properties.template to config.properties and set your key");
             System.exit(1);
         }

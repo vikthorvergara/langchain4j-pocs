@@ -5,7 +5,7 @@ import dev.langchain4j.data.segment.TextSegment;
 import dev.langchain4j.model.chat.ChatModel;
 import dev.langchain4j.model.embedding.EmbeddingModel;
 import dev.langchain4j.model.embedding.onnx.allminilml6v2.AllMiniLmL6V2EmbeddingModel;
-import dev.langchain4j.model.googleai.GoogleAiGeminiChatModel;
+import dev.langchain4j.model.openai.OpenAiChatModel;
 import dev.langchain4j.store.embedding.EmbeddingMatch;
 import dev.langchain4j.store.embedding.EmbeddingSearchRequest;
 import dev.langchain4j.store.embedding.EmbeddingStore;
@@ -19,12 +19,12 @@ public class RagService {
     private final EmbeddingStore<TextSegment> embeddingStore;
     private final ChatModel chatModel;
 
-    public RagService(String geminiApiKey) {
+    public RagService(String apiKey) {
         this.embeddingModel = new AllMiniLmL6V2EmbeddingModel();
         this.embeddingStore = new InMemoryEmbeddingStore<>();
-        this.chatModel = GoogleAiGeminiChatModel.builder()
-            .apiKey(geminiApiKey)
-            .modelName("gemini-3-flash-preview")
+        this.chatModel = OpenAiChatModel.builder()
+            .apiKey(apiKey)
+            .modelName("gpt-4o-mini")
             .build();
     }
 

@@ -2,7 +2,7 @@ package com.github.vikthorvergara.langchain4j.toolcalling;
 
 import com.github.vikthorvergara.langchain4j.common.Config;
 import dev.langchain4j.model.chat.ChatModel;
-import dev.langchain4j.model.googleai.GoogleAiGeminiChatModel;
+import dev.langchain4j.model.openai.OpenAiChatModel;
 import dev.langchain4j.service.AiServices;
 
 import java.util.Scanner;
@@ -10,15 +10,13 @@ import java.util.Scanner;
 public class ToolCallingApplication {
 
     public static void main(String[] args) {
-        String apiKey = Config.getGeminiApiKey();
+        String apiKey = Config.getOpenAiApiKey();
 
         System.out.println("Initializing tool-calling agent...");
 
-        ChatModel model = GoogleAiGeminiChatModel.builder()
+        ChatModel model = OpenAiChatModel.builder()
             .apiKey(apiKey)
-            .modelName("gemini-3-flash-preview")
-            .returnThinking(true)
-            .sendThinking(true)
+            .modelName("gpt-4o-mini")
             .build();
 
         Tools tools = new Tools();

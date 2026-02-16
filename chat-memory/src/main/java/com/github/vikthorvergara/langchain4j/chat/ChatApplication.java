@@ -5,7 +5,7 @@ import com.github.vikthorvergara.langchain4j.common.Config;
 public class ChatApplication {
 
     public static void main(String[] args) {
-        String apiKey = Config.getGeminiApiKey();
+        String apiKey = Config.getOpenAiApiKey();
         int port = 8080;
         int maxMessages = 20;
 

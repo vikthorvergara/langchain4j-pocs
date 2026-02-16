@@ -2,17 +2,17 @@ package com.github.vikthorvergara.langchain4j.extraction;
 
 import com.github.vikthorvergara.langchain4j.common.Config;
 import dev.langchain4j.model.chat.ChatModel;
-import dev.langchain4j.model.googleai.GoogleAiGeminiChatModel;
+import dev.langchain4j.model.openai.OpenAiChatModel;
 import dev.langchain4j.service.AiServices;
 
 public class ExtractionApplication {
 
     public static void main(String[] args) {
-        String apiKey = Config.getGeminiApiKey();
+        String apiKey = Config.getOpenAiApiKey();
 
-        ChatModel model = GoogleAiGeminiChatModel.builder()
+        ChatModel model = OpenAiChatModel.builder()
             .apiKey(apiKey)
-            .modelName("gemini-3-flash-preview")
+            .modelName("gpt-4o-mini")
             .build();
 
         Extractor extractor = AiServices.create(Extractor.class, model);

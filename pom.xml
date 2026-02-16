@@ -15,6 +15,7 @@
         <module>tool-calling</module>
         <module>structured-extraction</module>
         <module>chat-memory</module>
+        <module>image-analysis</module>
     </modules>
 
     <properties>
@@ -41,7 +42,7 @@
 
             <dependency>
                 <groupId>dev.langchain4j</groupId>
-                <artifactId>langchain4j-google-ai-gemini</artifactId>
+                <artifactId>langchain4j-open-ai</artifactId>
                 <version>${langchain4j.version}</version>
             </dependency>
 
@@ -91,7 +92,7 @@
 
         <dependency>
             <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-google-ai-gemini</artifactId>
+            <artifactId>langchain4j-open-ai</artifactId>
         </dependency>
 
         <dependency>

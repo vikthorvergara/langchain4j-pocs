@@ -11,7 +11,7 @@ import java.util.Scanner;
 public class RagApplication {
 
     public static void main(String[] args) throws IOException {
-        String apiKey = Config.getGeminiApiKey();
+        String apiKey = Config.getOpenAiApiKey();
 
         Path documentsDir = args.length > 0
             ? Path.of(args[0])

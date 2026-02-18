@@ -16,6 +16,7 @@
         <module>structured-extraction</module>
         <module>chat-memory</module>
         <module>image-analysis</module>
+        <module>ai-scorer</module>
     </modules>
 
     <properties>
